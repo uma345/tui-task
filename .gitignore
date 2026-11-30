@@ -1,0 +1,9 @@
+/TUI Challenge.zip
+/TUI Challenge/
+.DS_Store
+.idea/
+.vscode/
+.venv/
+__pycache__/
+/tui_hub_mobility_submission.zip
+/tui_hub_mobility_reviewed.zip

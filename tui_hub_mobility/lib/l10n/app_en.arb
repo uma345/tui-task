@@ -1,0 +1,120 @@
+{
+  "@@locale": "en",
+  "title": "TUI Mobility Hub",
+  "headline": "Where to next?",
+  "intro": "Compare direct and connecting flights to find the lowest total price.",
+  "plan": "Plan your journey",
+  "departure": "Departure",
+  "destination": "Destination",
+  "swap": "Swap departure and destination",
+  "search": "Find cheapest journey",
+  "explore": "Explore destinations",
+  "chooseCity": "Select {city} as destination",
+  "@chooseCity": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "load": "Loading flight connections…",
+  "refresh": "Refresh flight connections",
+  "refreshing": "Refreshing flight connections…",
+  "searching": "Finding the cheapest journey…",
+  "empty": "No flight connections are available yet.",
+  "sameCity": "Choose two different cities.",
+  "noRoute": "No route connects {from} to {to}.",
+  "@noRoute": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "retryLoad": "Retry loading flights",
+  "retrySearch": "Retry route search",
+  "network": "Could not reach the flight service.",
+  "timeout": "The flight service took too long to respond.",
+  "unauthorized": "Access to the flight service was denied.",
+  "server": "The flight service returned a server error.",
+  "requestFailed": "The flight service rejected the request.",
+  "malformed": "The flight service returned invalid data.",
+  "routeFailed": "The journey could not be calculated.",
+  "total": "Total price",
+  "journey": "{from} → {to}",
+  "@journey": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "flights": "{count, plural, one {{count} flight} other {{count} flights}}",
+  "@flights": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stops": "{count, plural, =0 {Nonstop} one {{count} stop} other {{count} stops}}",
+  "@stops": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "itinerary": "Flight itinerary",
+  "price": "{amount}",
+  "@price": {
+    "placeholders": {
+      "amount": {
+        "type": "int",
+        "format": "decimalPattern"
+      }
+    }
+  },
+  "legPrice": "Flight price {price}",
+  "@legPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "map": "Route map",
+  "openMap": "Open fullscreen map",
+  "mapDeparture": "Departure from {city}",
+  "@mapDeparture": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "mapStop": "Stop in {city}",
+  "@mapStop": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "mapArrival": "Arrival in {city}",
+  "@mapArrival": {
+    "placeholders": {
+      "city": {
+        "type": "String"
+      }
+    }
+  },
+  "mapAttribution": "© OpenStreetMap contributors",
+  "linkFailed": "Could not open the attribution link."
+}
